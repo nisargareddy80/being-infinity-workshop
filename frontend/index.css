@@ -22,3 +22,14 @@ body{
     width:75%;
     margin-bottom:10px;
 }
+#navbar{
+    text-align:center;
+    border-style: solid;
+    background-color:lightblue;
+    padding:10px;
+    margin-bottom:20px;
+}
+#navbar a{
+    text-decoration:none;
+    padding:10px;
+}
